@@ -1,0 +1,9 @@
+autogen-agentchat
+autogen-ext[openai]
+asyncio
+dotenv
+autogen-core
+pydantic
+streamlit
+json_schema_to_pydantic
+autogenstudio

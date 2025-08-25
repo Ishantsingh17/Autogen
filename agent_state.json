@@ -1,0 +1,19 @@
+{
+    "type": "AssistantAgentState",
+    "version": "1.0.0",
+    "llm_context": {
+        "messages": [
+            {
+                "content": "Can you help me with a travel itinerary for France from May to June? Keep it under 30 words.",
+                "source": "user",
+                "type": "UserMessage"
+            },
+            {
+                "content": "Paris, Provence (lavender blooms!), French Riviera, Dordogne region (medieval towns, castles).  Enjoy!  \n",
+                "thought": null,
+                "source": "Assistant",
+                "type": "AssistantMessage"
+            }
+        ]
+    }
+}
