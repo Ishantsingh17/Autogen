@@ -1,4 +1,4 @@
 .env
 .venv
 pyprject.toml
-.python-version.env
+.python-version
