@@ -7,3 +7,4 @@ pydantic
 streamlit
 json_schema_to_pydantic
 autogenstudio
+autogen-ext[docker]
